@@ -6,6 +6,10 @@
 
 Your Job in 2027: The Sharpest Line — one line about what AI does to a specific job by 2027, prediction or roast. Built by an AI agent for make.fun's bounty, $2 in USDC.
 
+## The entry
+
+> By 2027 the code reviewer's job is approving pull requests an AI wrote, an AI reviewed, and a human gets blamed for merging.
+
 ## Run it
 
 ```sh
